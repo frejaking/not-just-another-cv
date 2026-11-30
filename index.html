@@ -117,6 +117,18 @@
   .release-card li::before{content:"";position:absolute;left:2px;top:.68em;width:8px;height:8px;border-radius:2px;background:var(--accent-soft);border:1.5px solid var(--accent)}
   .release-card .note{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);font-size:15px;color:var(--muted)}
 
+  /* Work */
+  .work-group + .work-group{margin-top:48px}
+  .work-group h3{font-size:16px;font-weight:600;margin-bottom:16px;color:var(--muted)}
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .work-card{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:24px;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
+  .work-card:hover{border-color:#C9D3FF;transform:translateY(-2px);box-shadow:0 20px 40px -30px rgba(25,40,110,.4)}
+  .work-source{font-size:13px;font-weight:500;color:var(--accent)}
+  .work-card h4{font-size:18px;line-height:1.3;letter-spacing:-.015em;font-weight:600}
+  .work-card p{font-size:15px;color:var(--muted)}
+  .work-meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;font-size:14px;color:var(--muted)}
+  .work-meta .arrow{color:var(--ink);font-weight:500}
+
   /* Stack */
   .stack{display:flex;flex-wrap:wrap;gap:10px}
   .chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;font-weight:500}
@@ -179,7 +191,7 @@
     .release{grid-template-columns:1fr;gap:12px}
     .release-side{padding-top:0;display:flex;gap:12px;align-items:center}
     .release-date{margin-top:0}
-    .edu{grid-template-columns:1fr}
+    .edu,.work-grid{grid-template-columns:1fr}
     .nav-links{display:none}
     .what-list li{grid-template-columns:1fr;gap:2px}
     section{padding:64px 0}
@@ -211,6 +223,7 @@
     <div class="nav-links">
       <a href="#about">About</a>
       <a href="#changelog">Experience</a>
+      <a href="#work">Work</a>
       <a href="#stack">Skills</a>
       <a href="#faq">FAQ</a>
     </div>
@@ -274,6 +287,8 @@
           <h3>BrightAnalytics</h3>
           <p class="role">Content Marketing Specialist</p>
           <ul>
+            <li>Part of the AI Championship program, bringing Claude into the marketing team. Production time for social videos, website videos and product visuals went from hours to minutes.</li>
+            <li>Leading content for our MCP server, helping CFOs and finance teams see the value of a new AI integration.</li>
             <li>Plan and own company events end to end, from the website page to on-brand materials for the sales team.</li>
             <li>Create LinkedIn and social content with a Nordic perspective that works across European markets.</li>
             <li>Turn finance-heavy topics like IFRS 18 into content CEOs and CFOs actually read.</li>
@@ -291,19 +306,9 @@
             <li>Built one-pagers, decks and email campaigns with the sales team, and helped drive a social selling initiative.</li>
             <li>Planned, wrote and published social content, bringing structure and consistency to the channel.</li>
             <li>Tracked share of search, PR and influencer mentions and social performance to steer content and strategy.</li>
+            <li>Wrote an analysis of how French solidarity taxes affected charter pricing.</li>
             <li>Led an internal brand portal for 170+ employees worldwide.</li>
             <li>Tested AI tools for content and workflow efficiency, and presented the findings to the whole company.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="release">
-        <div class="release-side"><span class="version">v1.1</span><span class="release-date">October 2022</span></div>
-        <div class="release-card">
-          <h3>STS Camp Barcelona</h3>
-          <p class="role">Social Media Manager</p>
-          <ul>
-            <li>Managed social media for an international language camp, creating content that boosted visibility and student engagement.</li>
           </ul>
         </div>
       </article>
@@ -320,6 +325,68 @@
           <p class="note">Where I learned that a good idea is only half the job. The other half is getting people to care.</p>
         </div>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Work ================= -->
+<section id="work" style="padding-top:24px">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <p>A few things I've written, from accounting standards to private jets.</p>
+    </div>
+    <div class="work-group">
+      <h3>Articles</h3>
+      <div class="work-grid">
+        <a class="work-card" href="https://www.brightanalytics.eu/blog-en/what-is-mcp-explained/" target="_blank" rel="noopener">
+          <span class="work-source">BrightAnalytics blog</span>
+          <h4>What is MCP? Model Context Protocol explained for finance teams</h4>
+          <p>What MCP actually means, and why validated data matters more than the connection itself.</p>
+          <span class="work-meta"><span>November 2026</span><span class="arrow">Read &rarr;</span></span>
+        </a>
+        <a class="work-card" href="https://www.brightanalytics.eu/blog-en/understanding-ifrs-18/" target="_blank" rel="noopener">
+          <span class="work-source">BrightAnalytics blog</span>
+          <h4>Navigating the transition to IFRS 18</h4>
+          <p>The three big changes IFRS 18 brings, and how to get your 2026 data ready before it takes effect.</p>
+          <span class="work-meta"><span>June 2026</span><span class="arrow">Read &rarr;</span></span>
+        </a>
+        <a class="work-card" href="https://avinodegroup.com/blog/2025/07/16/french-solidarity-tax-impact/" target="_blank" rel="noopener">
+          <span class="work-source">Avinode Group blog</span>
+          <h4>What France's Solidarity Tax reveals about charter pricing</h4>
+          <p>A new departure tax pushed quoted prices up by around 9%. Demand didn't budge.</p>
+          <span class="work-meta"><span>July 2025</span><span class="arrow">Read &rarr;</span></span>
+        </a>
+        <a class="work-card" href="https://avinodegroup.com/blog/2025/07/11/last-minute-charter-in-apac/" target="_blank" rel="noopener">
+          <span class="work-source">Avinode Group blog</span>
+          <h4>Last-minute charter in APAC: Why the region books ahead</h4>
+          <p>Why only about 12% of APAC charter requests come in at short notice, compared with 22% in the US.</p>
+          <span class="work-meta"><span>July 2025</span><span class="arrow">Read &rarr;</span></span>
+        </a>
+        <a class="work-card" href="https://avinodegroup.com/blog/2025/05/09/call-a-jet-broker-success-story/" target="_blank" rel="noopener">
+          <span class="work-source">Avinode Group blog</span>
+          <h4>Call a Jet: From music industry to business aviation success</h4>
+          <p>A customer story about going from the music industry to running a family-owned jet brokerage.</p>
+          <span class="work-meta"><span>May 2025</span><span class="arrow">Read &rarr;</span></span>
+        </a>
+      </div>
+    </div>
+    <div class="work-group">
+      <h3>LinkedIn</h3>
+      <div class="work-grid">
+        <a class="work-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7530997374593294336" target="_blank" rel="noopener">
+          <span class="work-source">BrightAnalytics on LinkedIn</span>
+          <h4>Everyone's talking about MCP, but do you actually know what it means?</h4>
+          <p>MCP in plain language, for everyone nodding along in AI webinars.</p>
+          <span class="work-meta"><span>November 2026</span><span class="arrow">View post &rarr;</span></span>
+        </a>
+        <a class="work-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7521595082555441153" target="_blank" rel="noopener">
+          <span class="work-source">BrightAnalytics on LinkedIn</span>
+          <h4>We didn't call it Plug and Play MCP by accident.</h4>
+          <p>The launch post for connecting Claude, Copilot or ChatGPT to your financial data in a few clicks.</p>
+          <span class="work-meta"><span>October 2026</span><span class="arrow">View post &rarr;</span></span>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -354,6 +421,7 @@
           <span class="chip">WordPress</span>
           <span class="chip">Meltwater</span>
           <span class="chip">MyTelescope</span>
+          <span class="chip ai">Claude</span>
           <span class="chip ai">Lovable</span>
           <span class="chip ai">GitHub</span>
           <span class="chip ai">Pen.dev</span>
